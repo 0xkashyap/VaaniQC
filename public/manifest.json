@@ -1,0 +1,9 @@
+{
+  "name": "VaaniQC",
+  "short_name": "VaaniQC",
+  "description": "Voice-first QC prototype for Indian factory floors",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a"
+}
